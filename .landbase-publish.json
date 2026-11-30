@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "digest": "d8166a099af17a16d5aad3956fc5e24511af6338bc0c5e04cdc1ca56e15d4f91",
+  "digest": "6dc2a7728c31dde34bdb56e35967a82bf77d00bd9bfd8eda6f2b7a796d3a40b5",
   "versions": {
     "mcp-claude": "0.1.12",
     "mcp-cursor": "0.1.12",
-    "mcp-codex": "0.1.13",
+    "mcp-codex": "0.1.14",
     "cli-claude": "0.54.0",
     "cli-codex": "0.54.0",
     "skill-library": "0.2.0",
-    "mcp-portable": "0.1.13"
+    "mcp-portable": "0.1.14"
   },
   "files": [
     {
       "path": ".agents/plugins/marketplace.json",
       "mode": "100644",
-      "sha256": "8a487a088e80b0df0f653c5947a89a1a7909988589cf8f752cee9119d16e3701"
+      "sha256": "333ccc4d1fc761cd2c84b18b48350db77fa97fa825eede7802f36985146f0bb3"
     },
     {
       "path": ".claude-plugin/marketplace.json",
@@ -24,7 +24,7 @@
     {
       "path": ".codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "53ba2f10edd232e06e0ed5043ecfea24c470bc7bfdceb2ad9d365700f4015917"
+      "sha256": "080820d7681326cb38527fdcca4845a318f626bbcdcd6a0db2d609f92a87bab0"
     },
     {
       "path": ".cursor-plugin/marketplace.json",
@@ -44,7 +44,7 @@
     {
       "path": "README.md",
       "mode": "100644",
-      "sha256": "c6d1ca534c041ee474129a62c2ed8736323971c93787665e77384e7e817020df"
+      "sha256": "503f669e7ac403ad5f2315869af368f403fd72d0f788f17126a1710509f141a7"
     },
     {
       "path": "mcp.json",
@@ -54,7 +54,7 @@
     {
       "path": "plugin.json",
       "mode": "100644",
-      "sha256": "8b0f7df9f37b11fef371c85308d0e0b543e7123351237c94be7fe115c8ed949f"
+      "sha256": "032d6e8d41fc3757980ac8a63cbe997f5dbf3eab3fb317a305be051337330a9b"
     },
     {
       "path": "plugins/cli-claude/.claude-plugin/plugin.json",
@@ -213,6 +213,96 @@
     },
     {
       "path": "plugins/mcp-claude/skills/research-accounts/SKILL.md",
+      "mode": "100644",
+      "sha256": "ce7ec65c0478ad5ec2866c6008534d49aeb49b938d45665d9f9c0b39821fbd4d"
+    },
+    {
+      "path": "plugins/mcp-codex/.codex-plugin/plugin.json",
+      "mode": "100644",
+      "sha256": "175592dfd2cc04827c93973fb4bf0008c091b4e2972c538261ce5704d4f67dfe"
+    },
+    {
+      "path": "plugins/mcp-codex/.mcp.json",
+      "mode": "100644",
+      "sha256": "0e7e4c04cb309a33b04065f105677086192231cf518501030505fd23930df281"
+    },
+    {
+      "path": "plugins/mcp-codex/LICENSE",
+      "mode": "100644",
+      "sha256": "a3aa30c5489b025fe102e9f04b7902b05fe9b12e7a128ef47472179b370cba11"
+    },
+    {
+      "path": "plugins/mcp-codex/README.md",
+      "mode": "100644",
+      "sha256": "4b875f71cfd271009110007c54e46ac71dfe2fed415eb11352e999c0c6c0cdb1"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/advanced-search/SKILL.md",
+      "mode": "100644",
+      "sha256": "399c7443ae1511642886608576ff70af397d933e65853db5e8a8d6206cb3d1e4"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/build-prospect-list/SKILL.md",
+      "mode": "100644",
+      "sha256": "463c693edbdd236a68891281b954db9472f0bbc4f4999e10eb6aa1212c02b985"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/expand-dataset/SKILL.md",
+      "mode": "100644",
+      "sha256": "726cedeac4479915717f41c85322554c70aff15e04de7c17ab053e125ae90885"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/expand-dataset/agents/openai.yaml",
+      "mode": "100644",
+      "sha256": "bae71a80ad2685502b74fd8bfacc9d7c2609cfe9026c15258f0a7a399ffa32d7"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/expand-dataset/references/capability-boundaries.md",
+      "mode": "100644",
+      "sha256": "75275dd73c1aff90b7c485561e54cefc2f5de5bc76ff955bf313ac71f8926e10"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/export-list/SKILL.md",
+      "mode": "100644",
+      "sha256": "038f4a4eedad9a7fbf5e4458cac6d683679ac5e12c2d832ae4f5b20140e828a4"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/find-contact-info/SKILL.md",
+      "mode": "100644",
+      "sha256": "223124aee79cf79b9d9cb3c45151c664cb81be5560bd3d667569f14ed5994b58"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/find-lookalike-companies/SKILL.md",
+      "mode": "100644",
+      "sha256": "27bfef1c047d50105ee84336267f37463910341ce85ac36fe9454efc3addad21"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/get-started/SKILL.md",
+      "mode": "100644",
+      "sha256": "b4c166d16d98f56b2833c090d102a6acc8b71afa7a8e39e04ae6288f348e2250"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/import-and-match/SKILL.md",
+      "mode": "100644",
+      "sha256": "3a07afb25e35fa94ff67feb6f985a6f5673ffe100c61765bfe5251696b84d4d3"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/manage-datasets/SKILL.md",
+      "mode": "100644",
+      "sha256": "3541af0d2146b7c7405c14d7da6f2b79be19bce1de72dcd252e3f70de693484c"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/market-insights/SKILL.md",
+      "mode": "100644",
+      "sha256": "661375ba3abf24327798f177388a68fc950a094a60a32b2ca1b93be4af0dbdb8"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/qualify-list/SKILL.md",
+      "mode": "100644",
+      "sha256": "9eb0bd5dcede45c6dd23e62f8d640692ffb5dac3c3f11225df9c6f221fa939ff"
+    },
+    {
+      "path": "plugins/mcp-codex/skills/research-accounts/SKILL.md",
       "mode": "100644",
       "sha256": "ce7ec65c0478ad5ec2866c6008534d49aeb49b938d45665d9f9c0b39821fbd4d"
     },

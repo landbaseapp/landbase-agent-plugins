@@ -4,6 +4,9 @@ The Claude MCP plugin lives in [plugins/mcp-claude/](plugins/mcp-claude/).
 Use that folder for Claude Directory submissions; the repository also contains
 separate CLI plugins and a shared CLI skill library.
 
+The native Codex package lives in `plugins/mcp-codex/`; its marketplace entry
+selects that self-contained folder. The root remains the portable package.
+
 The Codex package and portable `mcp.json` use the restricted Landbase endpoint
 without billing tools. That catalog also applies when another host installs the
 portable package.
@@ -122,7 +125,7 @@ checkout link. Nothing is charged until you pay on that page.
 
 - `plugins/cli-claude/`: the `landbase-cli` plugin for Claude Code. It needs the
   `landbase-cli` program.
-- `.codex-plugin/` and `plugins/cli-codex/`: the same plugins for Codex.
+- `plugins/mcp-codex/` and `plugins/cli-codex/`: the same plugins for Codex.
 - `skill-library/`: GTM skills for `landbase-cli`.
 
 ## License

@@ -1,0 +1,9 @@
+{
+  "landbase": {
+    "type": "http",
+    "url": "https://mcp.landbase.com/mcp/openai",
+    "http_headers": {
+      "X-Landbase-Client": "codex"
+    }
+  }
+}
