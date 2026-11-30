@@ -1,0 +1,13 @@
+{
+  "name": "landbase-cursor-plugins",
+  "owner": {
+    "name": "Landbase"
+  },
+  "plugins": [
+    {
+      "name": "landbase",
+      "source": "plugins/mcp-claude",
+      "description": "Find, research, and analyze companies and people with Landbase."
+    }
+  ]
+}

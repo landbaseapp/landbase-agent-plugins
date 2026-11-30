@@ -1,0 +1,18 @@
+{
+  "name": "landbase",
+  "version": "0.1.12",
+  "description": "Find, research, and analyze companies and people using Landbase datasets, web research, and data you provide.",
+  "author": {
+    "name": "Landbase, Inc."
+  },
+  "homepage": "https://www.landbase.com",
+  "repository": "https://github.com/landbaseapp/landbase-agent-plugins",
+  "license": "MIT",
+  "logo": ".claude-plugin/icon.png",
+  "mcpServers": {
+    "landbase": {
+      "type": "http",
+      "url": "https://mcp.landbase.com/mcp"
+    }
+  }
+}

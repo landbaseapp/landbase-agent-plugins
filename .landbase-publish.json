@@ -1,13 +1,14 @@
 {
   "format": 1,
-  "digest": "11f8078e9bfd11c3c33cb14d2599408506c6abd27128939c3a6b8d685fba8897",
+  "digest": "d8166a099af17a16d5aad3956fc5e24511af6338bc0c5e04cdc1ca56e15d4f91",
   "versions": {
-    "mcp-claude": "0.1.11",
-    "mcp-codex": "0.1.12",
+    "mcp-claude": "0.1.12",
+    "mcp-cursor": "0.1.12",
+    "mcp-codex": "0.1.13",
     "cli-claude": "0.54.0",
     "cli-codex": "0.54.0",
     "skill-library": "0.2.0",
-    "mcp-portable": "0.1.12"
+    "mcp-portable": "0.1.13"
   },
   "files": [
     {
@@ -23,7 +24,12 @@
     {
       "path": ".codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "f29c47dee2be6e44c23ab83d680205a8d310fcd8443c5d491d2eddd850e27e43"
+      "sha256": "53ba2f10edd232e06e0ed5043ecfea24c470bc7bfdceb2ad9d365700f4015917"
+    },
+    {
+      "path": ".cursor-plugin/marketplace.json",
+      "mode": "100644",
+      "sha256": "89e09ee17cab5642b829c63fb2b4bf6bed3f3285ba3035b55ac0af19c3c20dab"
     },
     {
       "path": ".mcp.json",
@@ -48,7 +54,7 @@
     {
       "path": "plugin.json",
       "mode": "100644",
-      "sha256": "c9d8414498eb8d9846e04737dab505667d2ba429bb6e581153b2059d9fa8116f"
+      "sha256": "8b0f7df9f37b11fef371c85308d0e0b543e7123351237c94be7fe115c8ed949f"
     },
     {
       "path": "plugins/cli-claude/.claude-plugin/plugin.json",
@@ -118,7 +124,12 @@
     {
       "path": "plugins/mcp-claude/.claude-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "8bfd8bedaee57fe6d601102521a2fa51f793cf8fb16bc50a38edbf18ec2a8f4d"
+      "sha256": "5e3b6dc2dbd6b125af6e4497a4f1806c1df41d4669d9fb9ca024d1019598c902"
+    },
+    {
+      "path": "plugins/mcp-claude/.cursor-plugin/plugin.json",
+      "mode": "100644",
+      "sha256": "09940e6a4cdaa72bf38cb172163039bf61938760f7320f6086c06a3db1179456"
     },
     {
       "path": "plugins/mcp-claude/.mcp.json",
