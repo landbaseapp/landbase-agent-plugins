@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "digest": "8a50c7715dd24e6d537608094e2166297ffdab8dfaab610b3f67a70361205068",
+  "digest": "4f20670388d3e3e4190c0e59d07d01a4f25e1066aa0152fdf20589bd0c3396cd",
   "versions": {
     "mcp-claude": "0.1.13",
     "mcp-cursor": "0.1.13",
@@ -8,7 +8,8 @@
     "cli-claude": "0.54.0",
     "cli-codex": "0.54.0",
     "skill-library": "0.2.0",
-    "mcp-portable": "0.1.15"
+    "mcp-portable": "0.1.16",
+    "mcp-chatgpt-skills": "0.1.0"
   },
   "files": [
     {
@@ -24,7 +25,7 @@
     {
       "path": ".codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "e90845e68c4c4e02a4de9d0c3bbc5c2e6fdb72a0cd6518e37b6fe1c83c8f01d4"
+      "sha256": "a4ed51dd542b717465a10096a6a6a930c1bcb0cc35591c52ab075de15b4879e8"
     },
     {
       "path": ".cursor-plugin/marketplace.json",
@@ -44,7 +45,7 @@
     {
       "path": "README.md",
       "mode": "100644",
-      "sha256": "c53c3dc48024dc63b016a11704bc7a8706ddba7cae4e57fed491b0b77a3de18f"
+      "sha256": "da9ab87d09620a7583e55c70adb19136bd64c3469a60cfd963d76997a636ca03"
     },
     {
       "path": "mcp.json",
@@ -54,7 +55,7 @@
     {
       "path": "plugin.json",
       "mode": "100644",
-      "sha256": "1950e50ca8edeaeddc6fd7cef08f5843cf7258a7724b46f52ad0ced623aaadd4"
+      "sha256": "bab6f83c527f8d9f5c734b02bb53b442897e24060ae20283a1a3285f56cc25d4"
     },
     {
       "path": "plugins/cli-claude/.claude-plugin/plugin.json",
@@ -115,6 +116,96 @@
       "path": "plugins/cli-codex/skills/setup/SKILL.md",
       "mode": "100644",
       "sha256": "8f14a2b12c23bec6306fdde3329526bbaf48eadb7fe5fadd28a6da0bdc79ed37"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/.agents/plugins/marketplace.json",
+      "mode": "100644",
+      "sha256": "b882210b1cebf4a0955805542e57f1666b141c7ddeeb94b170cc78a19fd2c138"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/.codex-plugin/plugin.json",
+      "mode": "100644",
+      "sha256": "05a67bc853919c0182d74896ac1c9a299f55358d0e1affe9800bf49f765824d4"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/LICENSE",
+      "mode": "100644",
+      "sha256": "a3aa30c5489b025fe102e9f04b7902b05fe9b12e7a128ef47472179b370cba11"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/README.md",
+      "mode": "100644",
+      "sha256": "6c8c8feebb1105cbd6a65292d0fd3316b45177211623ab8e07533e203b2f9750"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/advanced-search/SKILL.md",
+      "mode": "100644",
+      "sha256": "399c7443ae1511642886608576ff70af397d933e65853db5e8a8d6206cb3d1e4"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/build-prospect-list/SKILL.md",
+      "mode": "100644",
+      "sha256": "463c693edbdd236a68891281b954db9472f0bbc4f4999e10eb6aa1212c02b985"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/expand-dataset/SKILL.md",
+      "mode": "100644",
+      "sha256": "726cedeac4479915717f41c85322554c70aff15e04de7c17ab053e125ae90885"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/expand-dataset/agents/openai.yaml",
+      "mode": "100644",
+      "sha256": "bae71a80ad2685502b74fd8bfacc9d7c2609cfe9026c15258f0a7a399ffa32d7"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/expand-dataset/references/capability-boundaries.md",
+      "mode": "100644",
+      "sha256": "75275dd73c1aff90b7c485561e54cefc2f5de5bc76ff955bf313ac71f8926e10"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/export-list/SKILL.md",
+      "mode": "100644",
+      "sha256": "038f4a4eedad9a7fbf5e4458cac6d683679ac5e12c2d832ae4f5b20140e828a4"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/find-contact-info/SKILL.md",
+      "mode": "100644",
+      "sha256": "223124aee79cf79b9d9cb3c45151c664cb81be5560bd3d667569f14ed5994b58"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/find-lookalike-companies/SKILL.md",
+      "mode": "100644",
+      "sha256": "27bfef1c047d50105ee84336267f37463910341ce85ac36fe9454efc3addad21"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/get-started/SKILL.md",
+      "mode": "100644",
+      "sha256": "b87776072612c4bef7fd7a1b856c50953eed21915641f0b42e2d8468c4f4ad27"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/import-and-match/SKILL.md",
+      "mode": "100644",
+      "sha256": "3a07afb25e35fa94ff67feb6f985a6f5673ffe100c61765bfe5251696b84d4d3"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/manage-datasets/SKILL.md",
+      "mode": "100644",
+      "sha256": "3541af0d2146b7c7405c14d7da6f2b79be19bce1de72dcd252e3f70de693484c"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/market-insights/SKILL.md",
+      "mode": "100644",
+      "sha256": "b16303fdc9a02c108f694b60a094a87fc6acc7ffb11a05a97e026f68e369044a"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/qualify-list/SKILL.md",
+      "mode": "100644",
+      "sha256": "9eb0bd5dcede45c6dd23e62f8d640692ffb5dac3c3f11225df9c6f221fa939ff"
+    },
+    {
+      "path": "plugins/mcp-chatgpt-skills/skills/research-accounts/SKILL.md",
+      "mode": "100644",
+      "sha256": "ce7ec65c0478ad5ec2866c6008534d49aeb49b938d45665d9f9c0b39821fbd4d"
     },
     {
       "path": "plugins/mcp-claude/.claude-plugin/icon.png",

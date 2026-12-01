@@ -1,0 +1,10 @@
+{
+  "name": "landbase-workflows",
+  "version": "0.1.0",
+  "description": "Twelve Landbase workflow skills. Requires a separately connected Landbase MCP server.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Landbase Workflows",
+    "shortDescription": "Workflow skills for your separately connected Landbase MCP tools."
+  }
+}

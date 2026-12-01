@@ -78,18 +78,51 @@ computer.
 
 ## Get started
 
-1. Install the plugin from the Claude directory. In Claude Code, you can also
-   add this repository as a marketplace:
+These steps apply to Claude. Other clients use the routes below.
+
+1. Install from this GitHub repository. In Claude web, Claude Desktop or
+   Cowork, open **Plugins → Add → Add marketplace**. On the older layout, use
+   **Customize → Plugins → Add → Add marketplace**. Choose **Add from a
+   repository** if shown, enter `landbaseapp/landbase-agent-plugins`, and install
+   **landbase** from **landbase-plugins**. In terminal Claude Code, run:
 
    ```
    /plugin marketplace add landbaseapp/landbase-agent-plugins
    /plugin install landbase@landbase-plugins
    ```
 
-2. Sign in with your Landbase account when Claude asks. If you do not have an
-   account, sign up at [landbase.com](https://www.landbase.com).
-3. Ask for a list, for example "Find Heads of RevOps at B2B SaaS companies in
-   the US with 100-500 employees."
+2. In Claude's unified **Plugins** page, open the installed Landbase plugin,
+   find its connector, and connect it. Use the **Connectors** quick filter to
+   find the connection if needed. On the older layout, open the installed
+   plugin's **Connectors** tab. In terminal Claude Code, run `/mcp`, select the
+   Landbase server, and authenticate. Complete OAuth and start a fresh session.
+   If you do not have an account, sign up at [landbase.com](https://www.landbase.com).
+3. Load `advanced-search` without running its workflow and call only the new
+   connection's `list_accounts` to verify setup. Searches and other workflows
+   are separate actions after installation.
+
+See [Claude's Plugins-page rollout guide](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
+and [Claude Code authentication](https://code.claude.com/docs/en/mcp#authenticate-with-remote-mcp-servers)
+for client controls.
+
+For Cursor, select `landbase` from `.cursor-plugin/marketplace.json`; its
+source is the complete `plugins/mcp-claude` package. VS Code and Copilot CLI
+can use the Claude-compatible marketplace. Do not install a CLI package or
+use the repository root as a Claude/Cursor package. See the
+[client installation guide](https://www.landbase.com/docs/install-mcp).
+
+For ChatGPT, the skills-only package has no bundled connector or OAuth step.
+The separate MCP connection uses `https://mcp.landbase.com/mcp/openai`.
+Business admins/owners can create it; Enterprise/Edu also permits members
+assigned the creation permission through RBAC. Other members use an
+admin-published Landbase connection from their workspace's approved list and
+complete their own Landbase OAuth. This is separate from the public store
+listing. Installing skills does not grant permission to create connections.
+Workspace admins can import the
+skills-only marketplace using Path `plugins/mcp-chatgpt-skills` to provide the
+twelve workflow skills. Importing an MCP package can make it desktop-only.
+This is an admin route, not a personal web-chat installer. See that package's
+[README](plugins/mcp-chatgpt-skills/README.md).
 
 ## Credits and approvals
 

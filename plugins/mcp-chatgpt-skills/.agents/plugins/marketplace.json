@@ -1,0 +1,20 @@
+{
+  "name": "landbase-chatgpt-workflows",
+  "interface": {
+    "displayName": "Landbase workflow skills"
+  },
+  "plugins": [
+    {
+      "name": "landbase-workflows",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
