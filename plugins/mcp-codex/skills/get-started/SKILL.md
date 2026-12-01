@@ -46,7 +46,7 @@ or a request to test the data, go to step 4.
    Give one or two examples from each group, and use the skill that fits.
 
    Computed signals (the `market-insights` and `expand-dataset` skills):
-   - "Which Series B fintechs in Europe added 20+ engineers in the last year?"
+   - "Find founder-led US IT managed service providers with 20-200 employees whose founder has been CEO for 15+ years."
    - "Which data teams doubled in size in 2026?"
    - "Rank these accounts by the median tenure of their engineers."
 
@@ -54,15 +54,12 @@ or a request to test the data, go to step 4.
    skill):
    - "How many B2B SaaS companies in Texas have 50-200 employees, by city?"
    - "Where do product managers from big tech companies go next?"
-   - "Which of my competitors grew their sales team the most this year?"
-
-   Content and infographics (the `market-insights` skill):
-   - "Give me the numbers for a LinkedIn post on AI hiring in fintech."
 
    Sales lists and next steps:
    - "Find VPs of Sales at fintech companies in London": the
      `build-prospect-list` skill.
-   - "Find every mechanic in Toronto": the `advanced-search` skill.
+   - "Find electrical and HVAC contractors in Texas with 20-200 employees":
+     the `advanced-search` skill.
    - "Keep only the companies that sell to hospitals": the `qualify-list`
      skill.
    - "Add funding and revenue to each company": the `research-accounts` skill.

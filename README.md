@@ -15,9 +15,9 @@ Find, research, and analyze companies and people using Landbase datasets, web re
 
 Use Landbase to discover companies and people, research or evaluate them, and answer questions across records, lists, and populations.
 
-Discover by custom criteria: Find people or companies using calculated attributes. For example, find companies with substantial platform-engineering teams and compare their security-to-platform-engineering staffing ratios.
+Discover by custom criteria: Find people or companies using calculated attributes. For example, find employers hiring heavily in clinical operations, rank them by open roles and show how much of their hiring focuses on that specialty.
 
-Connect data, uncover signals: Combine existing records with external context. For example, identify portfolio companies with more engineering than sales job postings.
+Connect data, uncover signals: Combine existing records with external context. For example, compare win rates across your won and lost deals by each company's current industry and size.
 
 Refresh and reclassify records: Update information and reassess which records fit. For example, refresh a candidate list and identify who appears to fit a role now.
 
@@ -31,7 +31,7 @@ Find work emails, direct dials and mobile phone numbers through one enrichment s
 
 The wider Landbase platform adds CRM enrichment and deduplication, integrations with Salesforce, HubSpot and Pipedrive, and connections to go-to-market execution platforms such as Instantly and HeyReach. Match and enrich an existing list, then take the results into your next workflow.
 
-Use it for market research, competitive intelligence, talent and hiring trends, numbers for charts and social posts, ICP/TAM mapping, account-based marketing lists, outbound prospecting and research, meeting and interview preparation, CRM enrichment, and business research on companies or people.
+Use it for market research, competitive intelligence, talent and hiring trends, numbers for charts, ICP/TAM mapping, account-based marketing lists, outbound prospecting and research, meeting and interview preparation, CRM enrichment, and business research on companies or people.
 
 Sign up for free at landbase.com. Pricing is simple: you ask for the work, and Landbase deducts the credits for each step when it runs.
 
@@ -39,10 +39,9 @@ This Claude plugin includes twelve skills and the Landbase MCP connection for se
 
 ## What you can ask
 
-- "Which Series B fintechs in Europe added 20+ engineers in the last year?"
+- "Find founder-led US IT managed service providers with 20-200 employees whose founder has been CEO for 15+ years."
 - "Where do product managers from big tech companies go next?"
 - "Which data teams doubled in size in 2026?"
-- "Which of my competitors grew their sales team the most this year? Give me the numbers for a LinkedIn post."
 - "Find VPs of Sales at fintech companies in London with 50-500 employees."
 - "Which of these companies sell to hospitals? Keep only the ones that do."
 - "Add industry, revenue and funding to this list."

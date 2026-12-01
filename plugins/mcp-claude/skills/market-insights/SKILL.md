@@ -1,6 +1,6 @@
 ---
 name: market-insights
-description: Answer market research, competitive intelligence and talent questions with numbers that Landbase computes from its private company, people, career-history and job-post data, instead of web search. Use when the user asks how many companies or people match something, which companies grew, hired or shrank, where people move between companies, how competitors compare, or wants numbers for a chart, an infographic or a social post, for example "Which Series B fintechs in Europe added 20+ engineers in the last year?" or "Where do product managers from big tech companies go next?". For a list of companies or people to contact, use the build-prospect-list skill.
+description: Answer market research, competitive intelligence and talent questions with numbers that Landbase computes from its private company, people, career-history and job-post data, instead of web search. Use when the user asks how many companies or people match something, which companies grew, hired or shrank, where people move between companies, how competitors compare, or wants numbers for a chart, for example "Compare Austin, Denver, Raleigh, Atlanta and Phoenix for data engineers" or "Where do product managers from big tech companies go next?". For a list of companies or people to contact, use the build-prospect-list skill.
 ---
 
 # Market insights
@@ -54,16 +54,13 @@ answers yet.
    - Give the dataset ID, so the user can check every number.
    - State only the definitions and limits that the dataset or the search
      proposal shows. Do not add limits that you guess.
-6. **Make it ready for content.** If the user wants a chart, an infographic or
-   a social post:
+6. **Make it ready for a chart.** If the user wants a chart:
    - If your app can make charts or images, make one from the table.
      Otherwise, give the table and one line on the chart to use (the type and
      the axes).
-   - For a post, write short text with the numbers and say that they come from
-     Landbase data.
-7. **Offer one next step at most, in total.** A chart suggestion for content
-   counts as that offer. Otherwise, one sentence is enough, for example the
-   list of the companies behind the numbers (the `build-prospect-list` skill).
+7. **Offer one next step at most, in total.** A chart suggestion counts as
+   that offer. Otherwise, one sentence is enough, for example the list of the
+   companies behind the numbers (the `build-prospect-list` skill).
    Do not add more offers.
 
 ## Rules

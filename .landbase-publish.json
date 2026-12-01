@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "digest": "6dc2a7728c31dde34bdb56e35967a82bf77d00bd9bfd8eda6f2b7a796d3a40b5",
+  "digest": "8a50c7715dd24e6d537608094e2166297ffdab8dfaab610b3f67a70361205068",
   "versions": {
-    "mcp-claude": "0.1.12",
-    "mcp-cursor": "0.1.12",
-    "mcp-codex": "0.1.14",
+    "mcp-claude": "0.1.13",
+    "mcp-cursor": "0.1.13",
+    "mcp-codex": "0.1.15",
     "cli-claude": "0.54.0",
     "cli-codex": "0.54.0",
     "skill-library": "0.2.0",
-    "mcp-portable": "0.1.14"
+    "mcp-portable": "0.1.15"
   },
   "files": [
     {
@@ -24,7 +24,7 @@
     {
       "path": ".codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "080820d7681326cb38527fdcca4845a318f626bbcdcd6a0db2d609f92a87bab0"
+      "sha256": "e90845e68c4c4e02a4de9d0c3bbc5c2e6fdb72a0cd6518e37b6fe1c83c8f01d4"
     },
     {
       "path": ".cursor-plugin/marketplace.json",
@@ -44,7 +44,7 @@
     {
       "path": "README.md",
       "mode": "100644",
-      "sha256": "503f669e7ac403ad5f2315869af368f403fd72d0f788f17126a1710509f141a7"
+      "sha256": "c53c3dc48024dc63b016a11704bc7a8706ddba7cae4e57fed491b0b77a3de18f"
     },
     {
       "path": "mcp.json",
@@ -54,7 +54,7 @@
     {
       "path": "plugin.json",
       "mode": "100644",
-      "sha256": "032d6e8d41fc3757980ac8a63cbe997f5dbf3eab3fb317a305be051337330a9b"
+      "sha256": "1950e50ca8edeaeddc6fd7cef08f5843cf7258a7724b46f52ad0ced623aaadd4"
     },
     {
       "path": "plugins/cli-claude/.claude-plugin/plugin.json",
@@ -124,12 +124,12 @@
     {
       "path": "plugins/mcp-claude/.claude-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "5e3b6dc2dbd6b125af6e4497a4f1806c1df41d4669d9fb9ca024d1019598c902"
+      "sha256": "c7e7c60cce3b41a49a2b8a1b295d119be187fd78c080c05c5fa4eb688bf3adf4"
     },
     {
       "path": "plugins/mcp-claude/.cursor-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "09940e6a4cdaa72bf38cb172163039bf61938760f7320f6086c06a3db1179456"
+      "sha256": "a7531d0254b147ce10315b7302960c70600a012eb1fdb45f1a0f941c7d253f7e"
     },
     {
       "path": "plugins/mcp-claude/.mcp.json",
@@ -144,7 +144,7 @@
     {
       "path": "plugins/mcp-claude/README.md",
       "mode": "100644",
-      "sha256": "335428c75f6604ba72655c2887cf7cc62f4a36d3a370b5724aa2dedc29bfa001"
+      "sha256": "c373201b629b6ac1956fd39520181adf3aa8bb9febc1fdaf08b58ff5e40d809a"
     },
     {
       "path": "plugins/mcp-claude/skills/advanced-search/SKILL.md",
@@ -189,7 +189,7 @@
     {
       "path": "plugins/mcp-claude/skills/get-started/SKILL.md",
       "mode": "100644",
-      "sha256": "2ef84accf1c63b3e649965bd4237f0f7cde7a3157dca24b75ae58d3f28ee57b9"
+      "sha256": "036d260f3a2f62811df366329e574b959b9e67449c4db5550da6eeaf466aabaf"
     },
     {
       "path": "plugins/mcp-claude/skills/import-and-match/SKILL.md",
@@ -204,7 +204,7 @@
     {
       "path": "plugins/mcp-claude/skills/market-insights/SKILL.md",
       "mode": "100644",
-      "sha256": "661375ba3abf24327798f177388a68fc950a094a60a32b2ca1b93be4af0dbdb8"
+      "sha256": "b16303fdc9a02c108f694b60a094a87fc6acc7ffb11a05a97e026f68e369044a"
     },
     {
       "path": "plugins/mcp-claude/skills/qualify-list/SKILL.md",
@@ -219,7 +219,7 @@
     {
       "path": "plugins/mcp-codex/.codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "175592dfd2cc04827c93973fb4bf0008c091b4e2972c538261ce5704d4f67dfe"
+      "sha256": "19be4c7d1af9955856d0930c146432b769cc5cd09c34bd648e8640db5c1dc42d"
     },
     {
       "path": "plugins/mcp-codex/.mcp.json",
@@ -279,7 +279,7 @@
     {
       "path": "plugins/mcp-codex/skills/get-started/SKILL.md",
       "mode": "100644",
-      "sha256": "b4c166d16d98f56b2833c090d102a6acc8b71afa7a8e39e04ae6288f348e2250"
+      "sha256": "b87776072612c4bef7fd7a1b856c50953eed21915641f0b42e2d8468c4f4ad27"
     },
     {
       "path": "plugins/mcp-codex/skills/import-and-match/SKILL.md",
@@ -294,7 +294,7 @@
     {
       "path": "plugins/mcp-codex/skills/market-insights/SKILL.md",
       "mode": "100644",
-      "sha256": "661375ba3abf24327798f177388a68fc950a094a60a32b2ca1b93be4af0dbdb8"
+      "sha256": "b16303fdc9a02c108f694b60a094a87fc6acc7ffb11a05a97e026f68e369044a"
     },
     {
       "path": "plugins/mcp-codex/skills/qualify-list/SKILL.md",
@@ -474,7 +474,7 @@
     {
       "path": "skills/get-started/SKILL.md",
       "mode": "100644",
-      "sha256": "b4c166d16d98f56b2833c090d102a6acc8b71afa7a8e39e04ae6288f348e2250"
+      "sha256": "b87776072612c4bef7fd7a1b856c50953eed21915641f0b42e2d8468c4f4ad27"
     },
     {
       "path": "skills/import-and-match/SKILL.md",
@@ -489,7 +489,7 @@
     {
       "path": "skills/market-insights/SKILL.md",
       "mode": "100644",
-      "sha256": "661375ba3abf24327798f177388a68fc950a094a60a32b2ca1b93be4af0dbdb8"
+      "sha256": "b16303fdc9a02c108f694b60a094a87fc6acc7ffb11a05a97e026f68e369044a"
     },
     {
       "path": "skills/qualify-list/SKILL.md",
