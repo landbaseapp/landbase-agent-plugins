@@ -12,7 +12,8 @@ credits.
 ## Steps
 
 1. **Find the dataset.** Use a dataset ID from this conversation, or call
-   `list_datasets` and ask the user which one. If the user has more than one
+   `list_datasets` and ask the user which one. If the user gave a name, pass a
+   word from it as `query`. If the user has more than one
    account, pass the same `account_id` on every call.
 2. **Read the columns.** Call `get_dataset_fields`. Do not guess column names.
    Call `preview_dataset` to see which columns have values.

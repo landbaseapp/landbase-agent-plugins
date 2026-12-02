@@ -11,8 +11,11 @@ every call.
 
 ## Find a dataset
 
-1. Call `list_datasets`. The newest datasets are first. To see more, increase
-   `offset`.
+1. Call `list_datasets`. The newest datasets are first. When the user names or
+   describes a dataset, pass a word from its name as `query`; it matches the
+   dataset's name, ID or workflow name, ignoring case. To keep one kind of
+   dataset, pass `workflow_name`, for example `enrich` (separate several with
+   commas). To see more, increase `offset`.
 2. Call `get_dataset` for the name, the status, the row count and the columns.
    Set `include_runs=true` to see the processing runs.
 3. Inspect values with `preview_dataset`. Its SQL reads every row of the

@@ -96,7 +96,8 @@ an optional expansion; an offer does not authorize another step.
   Returning to a parent does not require rebuilding it or discarding its children.
 - Keep a compact record of dataset IDs, purposes, parent IDs, relevant filters,
   and completed operations. Use those IDs rather than assuming “latest” is the
-  intended input. Recover earlier work with `list_datasets` and
+  intended input. Recover earlier work with `list_datasets` (narrow it with `query` or
+  `workflow_name`) and
   `get_dataset_lineage` (`direction="parents"` or `"children"`); lineage returns
   direct neighbors, so follow links as needed. Clarify only if the intended
   earlier dataset remains ambiguous after inspection.
