@@ -63,6 +63,8 @@ or a request to test the data, go to step 4.
    - "Keep only the companies that sell to hospitals": the `qualify-list`
      skill.
    - "Add funding and revenue to each company": the `research-accounts` skill.
+   - "Research these 4 companies: Kelvion, Alfa Laval, SWEP and Danfoss": the
+     `research-accounts` skill.
    - "Find work emails for these people": the `find-contact-info` skill.
    - "Find companies like our best customers": the `find-lookalike-companies`
      skill.

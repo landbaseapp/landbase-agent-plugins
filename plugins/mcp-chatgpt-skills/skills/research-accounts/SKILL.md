@@ -1,6 +1,6 @@
 ---
 name: research-accounts
-description: Add facts to each company or person in a Landbase dataset, or look up one company or person. It adds Landbase attributes (industry, size, revenue, location, funding, technologies) or runs an AI research task on each row (for example pricing model, recent news or a product detail). Use when the user asks to enrich, research or "find out X about each of these", or asks about one specific company or person.
+description: Add facts to each company or person in a Landbase dataset, or look up one company or person. It adds Landbase attributes (industry, size, revenue, location, funding, technologies) or runs an AI research task on each row (for example pricing model, recent news or a product detail). Use when the user asks to enrich, research or "find out X about each of these", or asks about one specific company or person, or asks about specific named companies or people.
 ---
 
 # Research accounts
@@ -9,7 +9,7 @@ There are three tools. Select the one that fits the request:
 
 | The user wants | Tool | Credits |
 | --- | --- | --- |
-| Data about one company or person | `match_company` or `match_person` | No |
+| Data about one company or person, or a few named ones | `match_company` or `match_person` | No |
 | Standard attributes on every row | `enrich_dataset` | No (0 credits) |
 | A custom fact on every row | `research_dataset` | Yes |
 
@@ -25,6 +25,24 @@ call.
   user that it is not verified.
 - Read `result.candidate`. If `result.matched` is false, tell the user that
   Landbase did not find a match.
+
+## A few named companies or people
+
+When the user names specific companies or people (names, websites, LinkedIn
+URLs or emails), use the match tools. Never send a list of named companies or
+people to `search`: `search` builds lists from criteria. "Companies like X" is a
+criterion and stays in `search`.
+
+- Up to about 10: call `match_company` or `match_person` once for each one.
+  For people, give `first_name`, `last_name` and `company_name`. Answer from
+  `result.candidate`, or call `enrich_record` for attributes.
+- For a custom fact on each one, or more than about 10: put the names in a
+  small CSV (name, website, country). The user gave the names, so one line of
+  confirmation is enough before the upload. Then call `upload_dataset`,
+  `run_workflow` with `workflow="onboard"`, `match_dataset` with
+  `enable_name_to_website=true`, and `research_dataset` on the matched
+  `output_dataset_id`.
+- If `search` returns `stage="named_entity_routing"`, follow its `next_step`.
 
 ## Standard attributes (`enrich_dataset`)
 

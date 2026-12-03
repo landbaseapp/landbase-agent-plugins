@@ -5,6 +5,9 @@ description: Build a list of B2B companies or people with Landbase from a plain-
 
 # Build a prospect list
 
+Not for named companies or people: use the `research-accounts` skill.
+"Companies like X" is a criterion and stays here.
+
 Landbase builds a dataset from a plain-language request. Each later step
 (qualify, research, enrich, export) makes a new dataset from the previous one.
 
