@@ -130,8 +130,9 @@ Some operations use Landbase credits: full search execution, qualification,
 custom research and contact enrichment. When you ask for one of these, Landbase
 deducts the credits when it runs. Claude does not stop to ask you to approve the
 cost. Lookalike expansion, attribute enrichment and downloads cost 0 credits.
-A dataset deletion needs your approval. To buy more credits, Claude can list the plans and give you a Stripe
-checkout link. Nothing is charged until you pay on that page.
+A dataset deletion needs your approval. With the standard Claude endpoint, Claude
+can list the plans and give you a link to buy more credits: Stripe Checkout or
+the Landbase Billing page. Nothing is charged until you confirm there.
 
 ## Data and privacy
 

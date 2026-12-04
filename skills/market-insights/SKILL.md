@@ -31,6 +31,8 @@ answers yet.
      until it changes. Do not start the same search again.
    - If the result has a `workflow_run_id`, call `get_workflow_run` until the
      status is `SUCCEEDED`. Then use its `output_dataset_id`.
+   - When the final workflow result has an `answer`, quote it for sizing and
+     count questions. Never quote the candidate dataset count.
 4. **Read the result.** Call `get_dataset` and `get_dataset_fields`; inspect
    values with `preview_dataset`. Preview SQL reads every row, so its counts,
    breakdowns, ordering, filters and top 10s cover the whole result. At most

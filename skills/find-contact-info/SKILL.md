@@ -48,6 +48,11 @@ a dataset. It uses credits. Phone numbers cost more credits than emails.
   the credits automatically.
   If the user asks to see the cost first, call the tool without `confirm`,
   show the quote, and wait for their answer.
+  If the user says the quote costs too much, show its `cost_breakdown` and
+  `cheaper_options`. When the user picks an option, call `run_workflow` with
+  its `run_workflow_arguments` to get that quote. Do not ask for the same
+  quote again with unchanged inputs: it returns the same numbers.
+  Emails only (`enrich_phone_number=false`) costs much less than phones.
 - Keep the `workflow_run_id`. A timeout does not stop the run. Check the status
   before you start the run again.
 - Do not send messages to the people on the list. This skill only finds contact

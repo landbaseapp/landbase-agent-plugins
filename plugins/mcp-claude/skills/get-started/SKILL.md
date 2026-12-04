@@ -107,10 +107,13 @@ Use this section when the balance is too low, a tool returns
    plan, as a pick list. The account's current plan is not in the list.
 3. Let the user select a plan. Do not select a plan for the user.
 4. After the user selects a plan, call `subscribe_plan` with its `plan_id`.
-   Give the user the `checkout_url`. Nothing is charged until the user pays on
-   that page. The link expires after 24 hours.
-5. When the user says that they paid, call `get_credit_balance` to make sure
-   that the credits are there. Then continue the step that failed.
+   Give the user the `checkout_url`. It opens Stripe Checkout for that plan, or
+   the Landbase Billing page, where the user selects the plan again and
+   confirms it. Tell the user which plan they chose. Nothing is charged until
+   the user confirms. If the user says the link doesn't work, call
+   `subscribe_plan` again.
+5. When the user says that they are done, call `get_credit_balance` to make
+   sure that the credits are there. Then continue the step that failed.
 
 ## Rules
 

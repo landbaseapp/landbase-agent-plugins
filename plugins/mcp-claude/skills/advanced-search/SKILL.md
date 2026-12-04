@@ -80,6 +80,15 @@ Variations:
   runs. Do not ask the user to approve the cost. If the user asks to see the
   cost first, call it without `confirm`, show the quote, and wait for their
   answer.
+  If the user says the quote costs too much, show its `cost_breakdown` and
+  `cheaper_options`. When the user picks an option, call `run_workflow` with
+  its `run_workflow_arguments` to get that quote. Do not ask for the same
+  quote again with unchanged inputs: it returns the same numbers.
+- If the user says a search quote costs too much, explain what drives it
+  (`cost_breakdown`, `cost_note`): mostly the data the query reads, and it can
+  include qualification of candidate rows. Offer the `cheaper_option_hints`,
+  then send the one change the user picks with the same `session_id`. Do not
+  resend an unchanged request for a new quote.
 - Use an `output_dataset_id` only when its run status is `SUCCEEDED`. If a run
   is `FAILED` or `CANCELLED`, stop and tell the user the reason.
 - Keep each `handle`, `session_id` and run ID in the conversation. A timeout

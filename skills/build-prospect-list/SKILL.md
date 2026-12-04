@@ -29,6 +29,12 @@ Landbase builds a dataset from a plain-language request. Each later step
      Continue requested work with `search(query="confirm", session_id=<same session>)`.
      If the user asked to see costs first, show the quote and wait for their answer.
      Otherwise do not ask for cost approval.
+   - If the user says a search quote costs too much, explain what drives it
+     (`cost_breakdown`, `cost_note`): mostly the data the query reads, such as
+     wide skills and career-history columns, and it can include qualification
+     of candidate rows. Offer the `cheaper_option_hints`, then send the one
+     change the user picks with the same `session_id`. Do not resend an
+     unchanged request for a new quote.
    - Follow the returned `next_step`. Poll retrieval with `get_workflow_run`
      until `SUCCEEDED`; stop on `FAILED` or `CANCELLED`. If retrieval is empty,
      skip qualification and report zero candidates, not an exhausted market.
@@ -43,6 +49,8 @@ Landbase builds a dataset from a plain-language request. Each later step
        qualification and call `transform_dataset` on the retrieval dataset with
        that SQL and `idempotency_key=filter_idempotency_key`. Poll to
        `SUCCEEDED` and use its `output_dataset_id` as final.
+     When the final-filter transform's result has an `answer`, quote it for any
+     size or count question. Never quote the retrieval candidate count.
      - `qualification_state="not_required"` without `final_filter_sql`: the
        successful retrieval `output_dataset_id` is final; no further call is needed.
      Preserve parameters, SQL and retry keys unchanged. Only use the final
