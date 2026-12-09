@@ -66,6 +66,13 @@ Variations:
 - For people, use the same pattern with titles: list A has the exact title,
   and list B adds the related titles. Qualify the people, not the companies.
 
+## Small or empty results
+
+If a search returns `result_diagnosis` from `get_workflow_run`, show its
+`summary` and offer its `suggestion` before you design list B: the filter it
+names is often the one to widen. Run the suggested search only after the user
+agrees, because it uses credits.
+
 ## When not to use it
 
 - The user wants a quick sample, a fixed small number of rows, or exactly the

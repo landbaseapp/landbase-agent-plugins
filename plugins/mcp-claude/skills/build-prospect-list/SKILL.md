@@ -87,6 +87,22 @@ Landbase builds a dataset from a plain-language request. Each later step
    - The largest possible list, the full market, or every company that fits:
      the `advanced-search` skill.
 
+## Small or empty results
+
+If `get_workflow_run` returns `result_diagnosis`, the search found very few rows.
+Show the user its `summary`, any `filter_steps` in their listed order, and
+name `most_restrictive` when present. If it has a `suggestion`, offer
+`suggestion.text` as one option. If the user chooses to broaden, use
+`suggestion.query` when present (otherwise formulate one broader query). For a
+default search, use the same `session_id` to get an ADC quote; show the quote and
+wait for approval before confirming. For a preview-origin search, follow the returned `next_step` to pause the
+revision for review, then prepare a quote from that revised preview. Show the
+quote and wait for approval before running the paid search. Recover the
+original preview ID if unavailable; never request a quote through an unpaused
+preview revision, which can start the full search automatically.
+Offer at most one broadening per request. If `status` is `unavailable`, say the
+result is small and offer to broaden it with the same quote steps.
+
 ## Rules
 
 - Use an `output_dataset_id` only when its run status is `SUCCEEDED`.
