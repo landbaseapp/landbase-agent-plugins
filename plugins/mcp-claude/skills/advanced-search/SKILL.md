@@ -53,9 +53,11 @@ that: it reads each company's website and keeps only the real fits.
    one dataset but returns at most 100 rows. Preview completed summaries, label
    examples as samples, and name any saved summary datasets as removable with
    `delete_dataset` after confirmation. If the available fields or transform
-   inputs cannot establish
-   the added-fit count, say so. You can state the credits used. Make at most
-   one optional suggestion.
+   inputs cannot establish the added-fit count, say so. You can state the
+   credits used. Report the counts that the tools returned. Do not say that the
+   list is complete, that it is all that Landbase can find, or how many more
+   exist. Make at most one optional suggestion, inside the user's place, size
+   and industry.
 
 Variations:
 
@@ -76,7 +78,7 @@ agrees, because it uses credits.
 ## When not to use it
 
 - The user wants a quick sample, a fixed small number of rows, or exactly the
-  query they wrote. Then run one search.
+  query they wrote. Then run one search and make no optional offer.
 - The user wants a scored TAM map from reference customers. That is a
   different Landbase agent, not this technique.
 

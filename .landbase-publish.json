@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "digest": "bc170d031504ce1027c9660e9f0a50d0856d6290a23e7b6953ae957c714dea84",
+  "digest": "6b35d3b74e3b3905136afec0c11588bba9439cf43e09c82e2ce7b874f4e5c26a",
   "versions": {
-    "mcp-claude": "0.1.18",
-    "mcp-cursor": "0.1.18",
-    "mcp-codex": "0.1.20",
+    "mcp-claude": "0.1.19",
+    "mcp-cursor": "0.1.19",
+    "mcp-codex": "0.1.21",
     "cli-claude": "0.54.0",
     "cli-codex": "0.54.0",
     "skill-library": "0.2.0",
-    "mcp-portable": "0.1.21",
-    "mcp-chatgpt-skills": "0.1.5"
+    "mcp-portable": "0.1.22",
+    "mcp-chatgpt-skills": "0.1.6"
   },
   "files": [
     {
@@ -25,7 +25,7 @@
     {
       "path": ".codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "3e045c0aba8e2811d47031d3ee620da4611ebfdd0c1fbf2424f76067de19134c"
+      "sha256": "51d8584da85b305d1ad9689520d252835b3545f600a660cd299bd1832198b77d"
     },
     {
       "path": ".cursor-plugin/marketplace.json",
@@ -55,7 +55,7 @@
     {
       "path": "plugin.json",
       "mode": "100644",
-      "sha256": "a50749c6839221b4c22836699b065f1cdd263f623b73704710a72035a41c0602"
+      "sha256": "eaa8aa580f62e1ff8ce76147d414c6397467ed01fa6943ffae7a94c3ed5f04f9"
     },
     {
       "path": "plugins/cli-claude/.claude-plugin/plugin.json",
@@ -125,7 +125,7 @@
     {
       "path": "plugins/mcp-chatgpt-skills/.codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "ef2c2001614924a44e2dc5d6dcc76b1d1a4a716b30f5a7023bf4d9cc8fc89258"
+      "sha256": "d13e152baf595e3aaeaac1032156a707f8c2ce84a8cc3f1dfc4a85f1241d1bd9"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/LICENSE",
@@ -140,17 +140,17 @@
     {
       "path": "plugins/mcp-chatgpt-skills/skills/advanced-search/SKILL.md",
       "mode": "100644",
-      "sha256": "1413504cbc9d115175884f3f77df36b1b26f49b08042ac1180a71cda0fe84f33"
+      "sha256": "c4fd01e1c341ca8cf63674bdeb1edf9f9068ddef8fc906f2d2537b65febe9cf7"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/skills/build-prospect-list/SKILL.md",
       "mode": "100644",
-      "sha256": "18155db07efeadfc45cf407a3430dfe58ec745bcc40a539d846de3256bab5772"
+      "sha256": "3dc843a6c39426bb93b409170235bad4d8686f1aa54cb40eb42322bd896a24a9"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/skills/expand-dataset/SKILL.md",
       "mode": "100644",
-      "sha256": "428a99c55bfae35a6bb5be195cee73bf6a583240e7eb02e812fc6c95c91b7989"
+      "sha256": "19aa57e0cf3995fa4b7d37b0e25881c009987ed61091f2598b8d0ad4135739b8"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/skills/expand-dataset/agents/openai.yaml",
@@ -180,12 +180,12 @@
     {
       "path": "plugins/mcp-chatgpt-skills/skills/get-started/SKILL.md",
       "mode": "100644",
-      "sha256": "652b34af038910ee94ba78577bdc2f555fd191956897ad1122ea1b60bc00fc29"
+      "sha256": "f6c61aff4a1a3fd81a4822c5035aaf6f4396d2f87324deac6b8d6a91a3f52553"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/skills/import-and-match/SKILL.md",
       "mode": "100644",
-      "sha256": "3a07afb25e35fa94ff67feb6f985a6f5673ffe100c61765bfe5251696b84d4d3"
+      "sha256": "4e3c111054641dfc9bd716fb035a8a7dc26924ea805700c53aa77c5ec25e8bff"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/skills/manage-datasets/SKILL.md",
@@ -195,12 +195,12 @@
     {
       "path": "plugins/mcp-chatgpt-skills/skills/market-insights/SKILL.md",
       "mode": "100644",
-      "sha256": "76d11828938743351fd1575c830a8291ce0e0d73664aab799b99cad09089f47c"
+      "sha256": "ba1272e9ec17f3c2dec46d5e328bb6a113935cb8fc275abf5a2050f7a5bf5378"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/skills/qualify-list/SKILL.md",
       "mode": "100644",
-      "sha256": "cc39a44d97b1e05baa04101535006878dd40ee1f7c48c50dec1c13d2f17ca4cc"
+      "sha256": "6c6736feb4af8e9472ad38a514387abd7338272c77bddfc590dc62cd100007e1"
     },
     {
       "path": "plugins/mcp-chatgpt-skills/skills/research-accounts/SKILL.md",
@@ -215,12 +215,12 @@
     {
       "path": "plugins/mcp-claude/.claude-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "17f1ad54cf7c5437319ea3b3b06537b37ebe8d8d32847396780af9c5c918731b"
+      "sha256": "0d0da27a7fda7797233ab91631efd14179205bf2b2a32e9762ba12c3ac2b3ea1"
     },
     {
       "path": "plugins/mcp-claude/.cursor-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "00c9cad2c5b48a3d72feb21a71e4e427469a3c46eca8a345f0abc34ebda0f7f4"
+      "sha256": "23757aeb0691e07d2fc032a9bca7959559550452a189da97f502a1b6ced769f2"
     },
     {
       "path": "plugins/mcp-claude/.mcp.json",
@@ -240,17 +240,17 @@
     {
       "path": "plugins/mcp-claude/skills/advanced-search/SKILL.md",
       "mode": "100644",
-      "sha256": "1413504cbc9d115175884f3f77df36b1b26f49b08042ac1180a71cda0fe84f33"
+      "sha256": "c4fd01e1c341ca8cf63674bdeb1edf9f9068ddef8fc906f2d2537b65febe9cf7"
     },
     {
       "path": "plugins/mcp-claude/skills/build-prospect-list/SKILL.md",
       "mode": "100644",
-      "sha256": "18155db07efeadfc45cf407a3430dfe58ec745bcc40a539d846de3256bab5772"
+      "sha256": "3dc843a6c39426bb93b409170235bad4d8686f1aa54cb40eb42322bd896a24a9"
     },
     {
       "path": "plugins/mcp-claude/skills/expand-dataset/SKILL.md",
       "mode": "100644",
-      "sha256": "428a99c55bfae35a6bb5be195cee73bf6a583240e7eb02e812fc6c95c91b7989"
+      "sha256": "19aa57e0cf3995fa4b7d37b0e25881c009987ed61091f2598b8d0ad4135739b8"
     },
     {
       "path": "plugins/mcp-claude/skills/expand-dataset/agents/openai.yaml",
@@ -280,12 +280,12 @@
     {
       "path": "plugins/mcp-claude/skills/get-started/SKILL.md",
       "mode": "100644",
-      "sha256": "3da06c327e4ba7c9d249195706afbfdb081dd9d8f9894f6e7de88467db3d0c8a"
+      "sha256": "1073d482824744d06ef3b66fb3b669eabfd3fa3f959706963858e0322970445d"
     },
     {
       "path": "plugins/mcp-claude/skills/import-and-match/SKILL.md",
       "mode": "100644",
-      "sha256": "3a07afb25e35fa94ff67feb6f985a6f5673ffe100c61765bfe5251696b84d4d3"
+      "sha256": "4e3c111054641dfc9bd716fb035a8a7dc26924ea805700c53aa77c5ec25e8bff"
     },
     {
       "path": "plugins/mcp-claude/skills/manage-datasets/SKILL.md",
@@ -295,12 +295,12 @@
     {
       "path": "plugins/mcp-claude/skills/market-insights/SKILL.md",
       "mode": "100644",
-      "sha256": "76d11828938743351fd1575c830a8291ce0e0d73664aab799b99cad09089f47c"
+      "sha256": "ba1272e9ec17f3c2dec46d5e328bb6a113935cb8fc275abf5a2050f7a5bf5378"
     },
     {
       "path": "plugins/mcp-claude/skills/qualify-list/SKILL.md",
       "mode": "100644",
-      "sha256": "cc39a44d97b1e05baa04101535006878dd40ee1f7c48c50dec1c13d2f17ca4cc"
+      "sha256": "6c6736feb4af8e9472ad38a514387abd7338272c77bddfc590dc62cd100007e1"
     },
     {
       "path": "plugins/mcp-claude/skills/research-accounts/SKILL.md",
@@ -310,7 +310,7 @@
     {
       "path": "plugins/mcp-codex/.codex-plugin/plugin.json",
       "mode": "100644",
-      "sha256": "fcbcfc52f25533b21ebd33242e97d21b22ad343e6c046e85db2daaa48a9874cc"
+      "sha256": "1d3a53cc3b96828ac93cb2aeb2de09833308e0fceb0964e2877beb40001eab76"
     },
     {
       "path": "plugins/mcp-codex/.mcp.json",
@@ -330,17 +330,17 @@
     {
       "path": "plugins/mcp-codex/skills/advanced-search/SKILL.md",
       "mode": "100644",
-      "sha256": "1413504cbc9d115175884f3f77df36b1b26f49b08042ac1180a71cda0fe84f33"
+      "sha256": "c4fd01e1c341ca8cf63674bdeb1edf9f9068ddef8fc906f2d2537b65febe9cf7"
     },
     {
       "path": "plugins/mcp-codex/skills/build-prospect-list/SKILL.md",
       "mode": "100644",
-      "sha256": "18155db07efeadfc45cf407a3430dfe58ec745bcc40a539d846de3256bab5772"
+      "sha256": "3dc843a6c39426bb93b409170235bad4d8686f1aa54cb40eb42322bd896a24a9"
     },
     {
       "path": "plugins/mcp-codex/skills/expand-dataset/SKILL.md",
       "mode": "100644",
-      "sha256": "428a99c55bfae35a6bb5be195cee73bf6a583240e7eb02e812fc6c95c91b7989"
+      "sha256": "19aa57e0cf3995fa4b7d37b0e25881c009987ed61091f2598b8d0ad4135739b8"
     },
     {
       "path": "plugins/mcp-codex/skills/expand-dataset/agents/openai.yaml",
@@ -370,12 +370,12 @@
     {
       "path": "plugins/mcp-codex/skills/get-started/SKILL.md",
       "mode": "100644",
-      "sha256": "652b34af038910ee94ba78577bdc2f555fd191956897ad1122ea1b60bc00fc29"
+      "sha256": "f6c61aff4a1a3fd81a4822c5035aaf6f4396d2f87324deac6b8d6a91a3f52553"
     },
     {
       "path": "plugins/mcp-codex/skills/import-and-match/SKILL.md",
       "mode": "100644",
-      "sha256": "3a07afb25e35fa94ff67feb6f985a6f5673ffe100c61765bfe5251696b84d4d3"
+      "sha256": "4e3c111054641dfc9bd716fb035a8a7dc26924ea805700c53aa77c5ec25e8bff"
     },
     {
       "path": "plugins/mcp-codex/skills/manage-datasets/SKILL.md",
@@ -385,12 +385,12 @@
     {
       "path": "plugins/mcp-codex/skills/market-insights/SKILL.md",
       "mode": "100644",
-      "sha256": "76d11828938743351fd1575c830a8291ce0e0d73664aab799b99cad09089f47c"
+      "sha256": "ba1272e9ec17f3c2dec46d5e328bb6a113935cb8fc275abf5a2050f7a5bf5378"
     },
     {
       "path": "plugins/mcp-codex/skills/qualify-list/SKILL.md",
       "mode": "100644",
-      "sha256": "cc39a44d97b1e05baa04101535006878dd40ee1f7c48c50dec1c13d2f17ca4cc"
+      "sha256": "6c6736feb4af8e9472ad38a514387abd7338272c77bddfc590dc62cd100007e1"
     },
     {
       "path": "plugins/mcp-codex/skills/research-accounts/SKILL.md",
@@ -525,17 +525,17 @@
     {
       "path": "skills/advanced-search/SKILL.md",
       "mode": "100644",
-      "sha256": "1413504cbc9d115175884f3f77df36b1b26f49b08042ac1180a71cda0fe84f33"
+      "sha256": "c4fd01e1c341ca8cf63674bdeb1edf9f9068ddef8fc906f2d2537b65febe9cf7"
     },
     {
       "path": "skills/build-prospect-list/SKILL.md",
       "mode": "100644",
-      "sha256": "18155db07efeadfc45cf407a3430dfe58ec745bcc40a539d846de3256bab5772"
+      "sha256": "3dc843a6c39426bb93b409170235bad4d8686f1aa54cb40eb42322bd896a24a9"
     },
     {
       "path": "skills/expand-dataset/SKILL.md",
       "mode": "100644",
-      "sha256": "428a99c55bfae35a6bb5be195cee73bf6a583240e7eb02e812fc6c95c91b7989"
+      "sha256": "19aa57e0cf3995fa4b7d37b0e25881c009987ed61091f2598b8d0ad4135739b8"
     },
     {
       "path": "skills/expand-dataset/agents/openai.yaml",
@@ -565,12 +565,12 @@
     {
       "path": "skills/get-started/SKILL.md",
       "mode": "100644",
-      "sha256": "652b34af038910ee94ba78577bdc2f555fd191956897ad1122ea1b60bc00fc29"
+      "sha256": "f6c61aff4a1a3fd81a4822c5035aaf6f4396d2f87324deac6b8d6a91a3f52553"
     },
     {
       "path": "skills/import-and-match/SKILL.md",
       "mode": "100644",
-      "sha256": "3a07afb25e35fa94ff67feb6f985a6f5673ffe100c61765bfe5251696b84d4d3"
+      "sha256": "4e3c111054641dfc9bd716fb035a8a7dc26924ea805700c53aa77c5ec25e8bff"
     },
     {
       "path": "skills/manage-datasets/SKILL.md",
@@ -580,12 +580,12 @@
     {
       "path": "skills/market-insights/SKILL.md",
       "mode": "100644",
-      "sha256": "76d11828938743351fd1575c830a8291ce0e0d73664aab799b99cad09089f47c"
+      "sha256": "ba1272e9ec17f3c2dec46d5e328bb6a113935cb8fc275abf5a2050f7a5bf5378"
     },
     {
       "path": "skills/qualify-list/SKILL.md",
       "mode": "100644",
-      "sha256": "cc39a44d97b1e05baa04101535006878dd40ee1f7c48c50dec1c13d2f17ca4cc"
+      "sha256": "6c6736feb4af8e9472ad38a514387abd7338272c77bddfc590dc62cd100007e1"
     },
     {
       "path": "skills/research-accounts/SKILL.md",

@@ -63,6 +63,15 @@ These families combine freely; they do not guarantee field coverage.
 For temporal, coverage-sensitive, or semantic/seed requests, read
 [capability boundaries](references/capability-boundaries.md).
 
+## Report only what the tools show
+
+- Give the rows and counts that the tools returned. Do not add doubts about
+  filters that the search applied, and do not list the columns that a result
+  does not have. If you name the columns, name all of them.
+- A count of zero means that Landbase observed none. It does not prove that
+  the team or function is absent, so do not use it as proof of a need.
+- Do not make claims about credits for steps that did not run.
+
 ## Execute the expansion
 
 Use `search` with its default routing when the expansion needs calculations across

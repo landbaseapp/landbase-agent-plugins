@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Start with Landbase, which gives agents answers beyond web search by computing custom signals from the user's own data, web data and private datasets. Check the sign-in, select the account, show the credit balance and plans, explain what Landbase can do (computed signals, market research, competitive intelligence, numbers for content, and sales lists), and offer a data test. Use when the user is new to Landbase, asks what Landbase or this MCP can do, asks how many credits they have, is out of credits, asks about plans, pricing or an upgrade, or asks whether Landbase data is accurate or how it compares with another data provider.
+description: Start with Landbase, which gives agents answers beyond web search by computing custom signals from the user's own data, web data and private datasets. Check the sign-in, select the account, show the credit balance and plans, explain what Landbase can do (computed signals, market research, competitive intelligence, numbers for content, and sales lists), and offer a data test. Use when the user is new to Landbase, asks what Landbase or this MCP can do, asks how many credits they have, is out of credits, asks about plans, pricing or an upgrade, asks whether Landbase data is accurate or how it compares with another data provider, or wants a data test on companies or people they know, for example "show me what Landbase has on these companies before we buy".
 ---
 
 # Get started with Landbase
@@ -8,8 +8,9 @@ description: Start with Landbase, which gives agents answers beyond web search b
 Landbase gives agents answers beyond web search. It computes custom signals
 from three sources: the user's own data (uploads and CRM exports), web data (AI
 research and qualification) and Landbase's private datasets on companies,
-people, career history and job posts. Each answer and each step makes a new
-dataset in the user's Landbase account, with the numbers behind it.
+people, career history and job posts. Each answer and each list step makes a
+new dataset in the user's Landbase account, with the numbers behind it. A
+lookup of one company or person does not.
 
 ## Offer choices as a pick list
 
@@ -41,8 +42,9 @@ or a request to test the data, go to step 4.
    user asks to see the cost first, show the quote and wait for their answer.
    Lookalike expansion, attribute enrichment and downloads cost 0 credits.
 3. **Show what Landbase can do.** Lead with computed answers, not with a list
-   of tools. Tell the user that Landbase is not only a filter on a database: it
-   calculates new signals in real time, and it is for more than sales lists.
+   of tools. Say in one sentence that Landbase does more than filter a
+   database: it calculates new signals in real time, and it is for more than
+   sales lists.
    Give one or two examples from each group, and use the skill that fits.
 
    Computed signals (the `market-insights` and `expand-dataset` skills):
@@ -80,10 +82,12 @@ or a request to test the data, go to step 4.
      people that they know well, for example their own company, their
      customers or their team. Do not add other options.
    - When the user names companies or people, run the test at once. Look up
-     each one with `match_company` or `match_person` (0 credits). Show what
-     Landbase returns for each one. Do not say that a record is correct: ask
+     each one with `match_company` or `match_person` (0 credits). Show the
+     values that the lookup returned for each one. Do not say that you show
+     every field, do not list the fields that it did not return, and do not
+     guess what else Landbase has. Do not say that a record is correct: ask
      the user to compare it with what they know.
-   - Make at most one optional suggestion, for example a larger test: a small
+   - Make at most one optional suggestion in total, for example a larger test: a small
      list for a segment that the user knows (the `build-prospect-list` skill),
      to compare with their own list.
 5. **Help the user start.** If the user does not have a request, ask what to

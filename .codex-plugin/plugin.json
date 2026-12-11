@@ -1,6 +1,6 @@
 {
   "name": "landbase",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Find, research, and analyze companies and people using Landbase datasets, web research, and data you provide.",
   "interface": {
     "displayName": "Landbase",
